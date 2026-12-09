@@ -1,0 +1,10 @@
+{
+  "title": "emacs_lisp_reference_manual",
+  "description": "GNU Emacs Lisp Reference Manual 中文翻译",
+  "navigation": {
+    "项目介绍": "#overview",
+    "文档": "#documentation",
+    "问题反馈": "https://github.com/phenix3443/emacs_lisp_reference_manual/issues"
+  },
+  "badges": []
+}
